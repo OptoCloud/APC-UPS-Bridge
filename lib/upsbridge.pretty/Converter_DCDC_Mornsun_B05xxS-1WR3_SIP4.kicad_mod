@@ -1,0 +1,264 @@
+(footprint "Converter_DCDC_Mornsun_B05xxS-1WR3_SIP4"
+	(version 20241229)
+	(generator "upsbridge_gen")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Mornsun B_S-1WR3 1 W isolated DC-DC, SIP-4, 11.6x6.0x10.16 mm, origin between pins 2 and 3, pads 2/3 offset outwards for an isolation gap (https://www.mornsun-power.com/public/uploads/pdf/B_S-1WR3.pdf)")
+	(tags "Mornsun B0505S-1WR3 SIP-4 isolated DC-DC")
+	(property "Reference" "REF**"
+		(at 0 -6.1 0)
+		(layer "F.SilkS")
+		(uuid "62df9bf8-98cf-5684-b4a9-0ab331241dba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Converter_DCDC_Mornsun_B05xxS-1WR3_SIP4"
+		(at 0 2.6 0)
+		(layer "F.Fab")
+		(uuid "13533311-ae0c-5eb4-af42-2551a26ca06c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mornsun-power.com/public/uploads/pdf/B_S-1WR3.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "632954a0-6cb1-5d19-a2f1-e75719d2e0f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "1 W isolated unregulated DC-DC converter, SIP-4"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c9f6d2e-657d-536a-8fa6-e5a9f64fa572")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.8 0.9)
+		(end 5.8 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ae2493f7-c9a7-5999-a72d-b69273edcf5d")
+	)
+	(fp_line
+		(start 5.8 0.9)
+		(end 5.8 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d88e273d-54ec-5a46-80c5-8d1c39d53d78")
+	)
+	(fp_line
+		(start 5.8 -5.1)
+		(end -5.8 -5.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7155e12c-61d9-5957-958c-3728f32fb614")
+	)
+	(fp_line
+		(start -5.8 -5.1)
+		(end -5.8 -0.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8c0bd8d4-f4a4-54af-9e48-4fdcdf5d95b2")
+	)
+	(fp_line
+		(start -5.8 -0.1)
+		(end -4.8 0.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cb5f6808-178b-59f3-85c0-af5605cbabe8")
+	)
+	(fp_line
+		(start -5.92 -5.22)
+		(end 5.92 -5.22)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ffb49f2-34b8-51c3-810a-ee3a5bed9730")
+	)
+	(fp_line
+		(start -5.92 -5.22)
+		(end -5.92 1.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ba926f8-52e5-5689-924d-f2c08bb5d569")
+	)
+	(fp_line
+		(start 5.92 -5.22)
+		(end 5.92 1.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cb281530-a874-5117-a789-1e58490fad98")
+	)
+	(fp_line
+		(start -5.92 1.02)
+		(end -4.85 1.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07342441-16ef-5bc0-b040-505717f41225")
+	)
+	(fp_line
+		(start 4.85 1.02)
+		(end 5.92 1.02)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11af99c7-d9c5-5a4e-8808-ea90a7ac5e93")
+	)
+	(fp_line
+		(start -6.3 0.6)
+		(end -6.3 -0.6)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "88d1d3a4-2478-55a6-b134-1189212159b0")
+	)
+	(fp_line
+		(start -6.05 -5.35)
+		(end 6.05 -5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6982767d-0772-5c04-ae1c-3aaa160febcf")
+	)
+	(fp_line
+		(start 6.05 -5.35)
+		(end 6.05 1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "41bf2ab4-176e-5b35-886f-316d55a872fe")
+	)
+	(fp_line
+		(start 6.05 1.4)
+		(end -6.05 1.4)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e6ac06c4-4c03-561b-a3a7-9688b3d391fc")
+	)
+	(fp_line
+		(start -6.05 1.4)
+		(end -6.05 -5.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8974abbc-d034-558b-b5ed-b612f96a2643")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.5 0)
+		(layer "F.Fab")
+		(uuid "a8fb1f4f-c4aa-567f-9794-6ae260ccf557")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -3.81 0)
+		(size 1.5 2.2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9f0debee-e6fd-5647-a7be-cb066ddadb64")
+	)
+	(pad "2" thru_hole oval
+		(at -1.27 0)
+		(size 2.2 1.5)
+		(drill 1
+			(offset -0.35 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a1524199-97a4-5820-95e0-c4cd23d9a9d0")
+	)
+	(pad "3" thru_hole oval
+		(at 1.27 0)
+		(size 2.2 1.5)
+		(drill 1
+			(offset 0.35 0)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "237900d7-142c-55cf-b797-e6294952e8e1")
+	)
+	(pad "4" thru_hole oval
+		(at 3.81 0)
+		(size 1.5 2.2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "119ccae1-67fb-5e8c-be7e-52dfbc5eccd8")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_DCDC_Murata_CRE1xxxxxxSC_THT.step"
+		(offset
+			(xyz -3.81 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

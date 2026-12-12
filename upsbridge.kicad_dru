@@ -1,0 +1,31 @@
+(version 1)
+
+# ---------------------------------------------------------------------------
+# UPSBridge custom design rules
+# Two galvanically separate domains: USB side (net class USB_SIDE, ground GND)
+# and UPS side (net class ISO_SIDE, ground ISO_GND).  Only U2 (ADM3251E) bridges
+# the barrier, inside its package.  Its two pad rows are 7.25 mm apart, so no
+# exception is needed for any pad.
+# ---------------------------------------------------------------------------
+
+# No copper of the two domains closer than 6 mm, on any layer.
+(rule "isolation_6mm_between_domains"
+	(severity error)
+	(constraint clearance (min 6mm))
+	(condition "A.hasNetclass('USB_SIDE') && B.hasNetclass('ISO_SIDE')"))
+
+# The keepout rule area ISO_GAP already forbids tracks, vias and pours on all
+# four layers.  No pad may reach into it either.
+(rule "isolation_gap_no_pads"
+	(severity error)
+	(constraint disallow pad)
+	(condition "A.intersectsArea('ISO_GAP')"))
+
+# Mounting holes (owner request, rev D): the ground pour of each side runs up to its two holes
+# and a ring of ground vias surrounds each hole.  The holes stay unplated and without an exposed
+# pad.  H1, H2 sit in GND and H3, H4 in ISO_GND: metal screws into a common metal chassis could
+# bridge the two grounds through a damaged solder mask, so use nylon hardware or an insulating case.
+(rule "mounting_hole_copper_clearance"
+	(severity error)
+	(constraint hole_clearance (min 0.4mm))
+	(condition "A.memberOfFootprint('H?')"))
