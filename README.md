@@ -9,20 +9,28 @@ socket, the computer through USB-B.
 
 ## Status
 
-**Revision E. Not fabricated, not tested.** The schematic and the four-layer board are complete
-and pass KiCad's electrical and design rule checks (`docs/erc.rpt`, `docs/drc.rpt`). Nothing has
-been ordered. The simulations are screening evidence only, and no bench measurement exists.
+| Revision | State |
+|---|---|
+| D | **Fabricated and assembled by JLCPCB, tested, and in service.** It is the adapter behind the live UPS figures at [status.optocloud.no/power](https://status.optocloud.no/power). Uses an FT231XS. |
+| E | **Not fabricated, not tested.** This is the design in this repository: the FT231XS is replaced by a CH340C and the supply switch is removed. |
+
+The files here are revision E. Its schematic and four-layer board are complete and pass KiCad's
+electrical and design rule checks (`docs/erc.rpt`, `docs/drc.rpt`), but the changes from D to E
+have only been simulated. `docs/REPORT.md` describes both revisions and what changed between
+them.
 
 Most of the design work, the report and the scripts were produced with an AI assistant (Claude)
-under the owner's direction, with hand edits to the layout by the owner. Treat all of it as
-unverified until a built board has been measured.
+under the owner's direction, with hand edits to the layout by the owner.
 
 ## Use at your own risk
 
-The isolation barrier follows the isolator's datasheet and the layout rules cited in the report,
-but it has not been tested. Do not rely on it for safety. One deliberate limitation: the board
-draws 120 to 155 mA at all times, also in USB suspend, so it does not meet the USB suspend
-current limit.
+Revision D working in service shows that the adapter functions. It is not a test of the
+isolation barrier: the barrier follows the isolator's datasheet and the layout rules cited in the
+report, and its withstand voltage has not been measured on a board. Do not rely on it for safety.
+Revision E is unbuilt, so treat it as unverified.
+
+One deliberate limitation of revision E: the board draws 120 to 155 mA at all times, also in USB
+suspend, so it does not meet the USB suspend current limit.
 
 This project is not affiliated with or endorsed by APC or Schneider Electric. Names are used
 only to describe the equipment the adapter is designed for.
@@ -41,8 +49,9 @@ only to describe the equipment the adapter is designed for.
 | `reports/`, `research_notes/` | Background research on isolated UPS serial adapters |
 | `renders/` | Renders of the current board |
 
-Not published: fabrication outputs (`fab/`), while nothing has been ordered, scratch output
-(`out/`), and `archive/`, the earlier revisions that the report mentions.
+Not published: fabrication outputs for revision E (`fab/`), which has not been ordered, scratch
+output (`out/`), and `archive/`, the earlier revisions that the report mentions, revision D
+included.
 
 ## Opening the project
 

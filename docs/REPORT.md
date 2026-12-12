@@ -1,6 +1,8 @@
 # APC UPS Bridge (UPSBridge) rev E: design report
 
-Isolated USB to RS-232 adapter for an APC Smart-UPS. Built with KiCad 10.0.8 (kicad-cli and its bundled Python `pcbnew` API). Nothing was ordered or uploaded.
+Isolated USB to RS-232 adapter for an APC Smart-UPS. Built with KiCad 10.0.8 (kicad-cli and its bundled Python `pcbnew` API).
+
+Update 2026-12-12 (owner): revision D has since been fabricated and assembled by JLCPCB, tested, and is in service (live figures at https://status.optocloud.no/power). Revision E, described first below, has not been fabricated or tested. Statements further down that nothing was ordered were written before that.
 
 ## Rev E (2026-11-27): CH340C, no supply switch. This section is the current design.
 
